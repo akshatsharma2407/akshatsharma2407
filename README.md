@@ -1,13 +1,13 @@
 ## Hi there 👋 I am Akshat Sharma
 
-I'm a data scientist with strong skills in data analysis, visualization, and machine learning. I work on end-to-end data science projects, deriving insights from large datasets and solving complex problems. Beyond programming, I enjoy writing tutorials, creating personal projects, and participating in programming challenges. My work is focused on applying data science techniques effectively and sharing knowledge through blogs and articles.
+I'm a data scientist with strong skills in data analysis, visualization, and machine learning. I work on end-to-end data science projects, deriving insights from large datasets and solving complex problems. Beyond programming, I enjoy creating personal projects, and participating in programming challenges. My work is focused on applying data science techniques effectively and sharing knowledge through blogs and articles.
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=akshatsharma2407&theme=dark)](https://git.io/streak-stats)
 
 ## 🔧 Skills & Tools
 
 - **Languages:** Python, SQL, HTML.
-- **Libraries & Frameworks:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Plotly, flask.
+- **Libraries & Frameworks:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Plotly, FastAPI.
 - **Tools:** Jupyter, Git,Github, Streamlit, VS Code
 - **Data Science:** Data Analysis, Machine Learning, Data Visualization, Predictive Modeling, Clustering, Regression, Deep Learning
 - **Databases:** MySQL.
