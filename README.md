@@ -9,7 +9,7 @@ I'm a data scientist with strong skills in data analysis, visualization, and mac
 - **Languages:** Python, SQL, HTML.
 - **Libraries & Frameworks:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Plotly, FastAPI, Pytorch.
 - **Tools:** Jupyter, Git,Github, Streamlit, VS Code
-- **Data Science:** Data Analysis, Machine Learning, Data Visualization, Predictive Modeling, Clustering, Regression, Deep Learning
+- **Data Science:** Data Analysis, Machine Learning, Data Visualization, Predictive Modeling, Clustering, Regression, Deep Learning, Gen AI, Agentic AI.
 - **Databases:** MySQL.
 
 ## 📈 My Data Science Journey
